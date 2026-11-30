@@ -1,0 +1,1 @@
+De-identified individual participant data are available upon reasonable request and upon signing a data access agreement. If you need, please contact [mail to:jingj_bjttyy@163.com](mailto:jingj_bjttyy@163.com) to obtain permission.
